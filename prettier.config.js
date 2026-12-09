@@ -1,6 +1,9 @@
-const styleguide = require('@vercel/style-guide/prettier');
-
+/** @type {import('prettier').Config} */
 module.exports = {
-  ...styleguide,
-  plugins: [...styleguide.plugins, 'prettier-plugin-tailwindcss'],
+  endOfLine: 'lf',
+  tabWidth: 2,
+  printWidth: 80,
+  useTabs: false,
+  singleQuote: true,
+  plugins: ['prettier-plugin-tailwindcss'],
 };
